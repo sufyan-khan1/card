@@ -1,0 +1,74 @@
+<div class="cards">
+    <div class="card">
+        <img src="https://images.stripeassets.com/fzn2n1nzq965/1CBkJePR5Cwf2QNIVCia1I/c0a702cec7a3814c69f21f86b89ed718/lovable.png?w=432&q=90" alt="">
+        <h3>Lovable</h3>
+    </div>
+
+    <div class="card">
+        <img src="https://picsum.photos/280/380?1" alt="">
+        <h3>Runway</h3>
+    </div>
+
+    <div class="card">
+        <img src="https://picsum.photos/280/380?2" alt="">
+        <h3>Supabase</h3>
+    </div>
+
+    <div class="card">
+        <img src="https://picsum.photos/280/380?3" alt="">
+        <h3>Linear</h3>
+    </div>
+</div>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#fff;
+    padding:40px;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:nowrap; /* 4 cards ek line me */
+}
+
+.card{
+    width:280px;
+    cursor:pointer;
+    border-radius:16px;
+    overflow:hidden;
+    background:#fff;
+    transition:transform .35s ease;
+}
+
+.card:hover{
+    transform:scaleX(1.05);
+}
+
+.card img{
+    width:100%;
+    height:380px;
+    object-fit:cover;
+    display:block;
+    border-radius:16px;
+    transition:transform .35s ease;
+}
+
+.card:hover img{
+    transform:scaleX(1.08);
+}
+
+.card h3{
+    margin-top:12px;
+    font-size:22px;
+    font-weight:600;
+}
+</style>
